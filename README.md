@@ -32,38 +32,5 @@ portfolio/
 └── README.md
 ```
 
-##  Menjalankan Proyek
-
-Clone repository:
-
-```bash
-git clone https://github.com/USERNAME/portfolio.git
-```
-
-Masuk ke folder proyek:
-
-```bash
-cd portfolio
-```
-
-Jalankan server lokal:
-
-```bash
-python -m http.server 8000
-```
-
-Lalu buka:
-
-```
-http://localhost:8000
-```
-
-##  Kontak
-
-- Email : your@email.com
-- GitHub : https://github.com/USERNAME
-- LinkedIn : https://linkedin.com/in/USERNAME
-
----
 
 © 2026 Muhammad Zayyan Fahrezi
